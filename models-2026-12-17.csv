@@ -1,0 +1,24 @@
+rank_agent_profile,model,provider,input_usd_per_1m,cached_usd_per_1m,output_usd_per_1m,context,agent_profile_usd_month,notes,source_url,price_basis,checked_date
+1,Qwen3.7-Flash,Alibaba,0.03,0.006,0.13,256K,0.37,<=32K tier; implicit cache hit = 20% of input (Alibaba rule); cheapest list,https://www.alibabacloud.com/help/en/model-studio/model-pricing,"USD, International (Singapore) list",2026-12-17
+2,Doubao Seed 2.0 Mini,ByteDance,0.0298,0.006,0.298,256K,0.70,CNY0.20/0.04/2.00 <=32K tier,https://www.volcengine.com/docs/82379/1544106,CNY list converted at ¥6.72/$,2026-12-17
+3,Hunyuan Hy4 Flash,Tencent,0.07,0.003,0.281,1M,0.73,1M free tokens/model new TokenHub acct to Dec 31,https://www.tencentcloud.com/document/product/1300/78937,USD list (TokenHub),2026-12-17
+4,MiMo-V2.6-Flash,Xiaomi,0.14,0.0028,0.28,1M,0.86,Batch -50%,https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/batch-api,"USD, overseas list",2026-12-17
+5,Step 3.5 Flash,StepFun,0.1,0.02,0.3,262K,0.96,,https://platform.stepfun.ai/docs/en/guides/pricing/details,USD list,2026-12-17
+6,Doubao Seed 2.1 Lite,ByteDance,0.119,0.0238,0.402,1M,1.23,CNY0.80/0.16/2.70; Seed 2.0 Pro shuts Jan 22 2027,https://www.volcengine.com/docs/82379/1544106,CNY list converted at ¥6.72/$,2026-12-17
+7,GLM-5.3-Flash,Zhipu/Z.ai,0.15,0.03,0.5,1M,1.54,FlashX $0.37/$1.25 faster,https://docs.z.ai/guides/overview/pricing,USD list (Z.ai),2026-12-17
+8,MiniMax-M3.1-Flash,MiniMax,0.15,0.015,0.6,1M,1.62,Flat any length,https://platform.minimax.io/docs/pricing/overview,USD list,2026-12-17
+9,Qwen3.8-Flash,Alibaba,0.15,,0.47,1M,2.44,"Cache discount exists; exact hit rate console-only, not publicly listed (checked Dec 17) - charged at full input here",https://www.alibabacloud.com/help/en/model-studio/model-pricing,"USD, International (Singapore) list",2026-12-17
+10,MiMo-V2.6-Pro,Xiaomi,0.435,0.0036,0.87,1M,2.64,Batch -50%; cache near-free,https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/batch-api,"USD, overseas list",2026-12-17
+11,DeepSeek V4.1 Flash (peak),DeepSeek,0.3,0.006,1.2,1M,3.05,Off-peak half price; peak 01-04/06-10 UTC Mon-Fri; served by 1214 build,https://api-docs.deepseek.com/quick_start/pricing/,"USD list, peak",2026-12-17
+12,ERNIE 5.5 Flash Preview,Baidu,0.298,0.0298,1.19,1M,3.21,Peak list CNY2/0.2/8; off-peak half; 50% promo ended Nov 30,https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya,CNY list converted at ¥6.72/$,2026-12-17
+13,Qwen3.7-Plus,Alibaba,0.4,0.08,1.6,1M,4.64,<=256K tier; >256K $1.20/$4.80; implicit cache hit = 20% of input,https://www.alibabacloud.com/help/en/model-studio/model-pricing,"USD, International (Singapore) list",2026-12-17
+14,Hunyuan Hy4,Tencent,0.834,0.042,2.501,1M,7.01,50% off until Dec 31 2026 Beijing -> $0.417/$1.251,https://www.tencentcloud.com/document/product/1300/78937,USD list (TokenHub),2026-12-17
+15,MiniMax-M4,MiniMax,0.8,0.05,3.1,1M,8.20,Released Dec 3 2026; US hosting $1.20/$4.65,https://platform.minimax.io/docs/pricing/overview,USD list,2026-12-17
+16,Step 5,StepFun,1.0,0.1,2.7,1M,8.20,GA Dec 1; limits by top-up tier,https://platform.stepfun.ai/docs/en/guides/pricing/details,USD list,2026-12-17
+17,DeepSeek V4 Pro (peak),DeepSeek,1.32,0.044,3.96,1M,10.91,Off-peak $0.66/$1.98,https://api-docs.deepseek.com/quick_start/pricing/,"USD list, peak",2026-12-17
+18,ERNIE 5.1,Baidu,0.595,,2.68,128K,11.31,CNY4/18 <=32K; 32-128K CNY6/22; no cache price listed,https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya,CNY list converted at ¥6.72/$,2026-12-17
+19,Doubao Seed 2.1 Pro,ByteDance,0.893,0.178,4.46,1M,12.13,CNY6/1.2/30 converted; BytePlus intl differs,https://www.volcengine.com/docs/82379/1544106,CNY list converted at ¥6.72/$,2026-12-17
+20,GLM-5.4,Zhipu/Z.ai,1.4,0.26,4.4,1M,13.68,Same price as 5.3/5.2/5.1; API live Dec 2,https://docs.z.ai/guides/overview/pricing,USD list (Z.ai),2026-12-17
+21,Qwen4-Max,Alibaba,1.5,,4.5,1M,24.00,"Intl Singapore; cache discount exists, exact hit rate console-only (checked Dec 17); 1M free tokens 90d; batch -50%",https://www.alibabacloud.com/help/en/model-studio/model-pricing,"USD, International (Singapore) list",2026-12-17
+22,Kimi K3.1 Pro,Moonshot,2.0,0.2,10.0,1M,25.60,Flagship; batch 60% ($1.20/$6.00); cache writes billed separately; $1 min top-up,https://platform.kimi.ai/docs/pricing/chat,USD list,2026-12-17
+23,Kimi K3,Moonshot,3.0,0.3,15.0,1M,38.40,K2 line retiring end-Dec 2026,https://platform.kimi.ai/docs/pricing/chat,USD list,2026-12-17
