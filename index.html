@@ -197,5 +197,27 @@ document.querySelectorAll("[data-p]").forEach(function (b) {
 });
 render();
 </script>
+<script>
+/* Privacy-friendly page-view counter (Abacus, no account, no cookies, no fingerprinting).
+   Stores only an integer per key. Session-deduped; localhost and ?me=1 browsers are skipped. */
+(function () {
+  try {
+    var host = location.hostname;
+    if (host === "localhost" || host === "127.0.0.1" || host === "") return;
+    var q = new URLSearchParams(location.search);
+    if (q.get("me") === "1") { try { localStorage.setItem("cmw_no_count", "1"); } catch (e) {} return; }
+    try { if (localStorage.getItem("cmw_no_count") === "1") return; } catch (e) {}
+    var ss = window.sessionStorage;
+    if (ss.getItem("cmw_pv_counted")) return;
+    ss.setItem("cmw_pv_counted", "1");
+    var NS = "chinamodelwire-calc-7f3k9";
+    var day = new Date().toISOString().slice(0, 10);
+    ["pv-total", "pv-" + day].forEach(function (key) {
+      fetch("https://abacus.jasoncameron.dev/hit/" + NS + "/" + key,
+        { mode: "cors", cache: "no-store", keepalive: true }).catch(function () {});
+    });
+  } catch (e) { /* counter must never break the page */ }
+})();
+</script>
 </body>
 </html>
