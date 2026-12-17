@@ -1,0 +1,16 @@
+# China Model Wire
+
+> Hands-on tests of Chinese AI models for overseas developers: API price maps, cache-aware cost math, checkpoint file audits, and routing verdicts. We publish no latency numbers we have not measured.
+
+## Free tools
+- China AI model API cost calculator: single-page tool ranking 23 Chinese models (Qwen, DeepSeek, GLM, Kimi, Doubao, MiniMax, Hunyuan, MiMo, StepFun, ERNIE) by cache-aware monthly cost. Enter monthly input/output tokens and cache-hit rate. Data snapshot Dec 15, 2026, list prices checked Dec 11-15, 2026. Cheapest agent profile (10M input at 80% cache + 2M output): Qwen3.7-Flash $0.56; most expensive: Kimi K3 $38.40.
+- china-model-router Skill (free, open source): https://github.com/chinamodelwire/china-model-router
+- Checkpoint Audit Pack (free, open source): https://github.com/chinamodelwire/checkpoint-audit-pack
+
+## Key facts (Dec 15, 2026 snapshot)
+- Cache price, not headline input price, decides agent bills: cached input runs $0.0028-$0.006 per 1M tokens on MiMo-V2.6-Flash, Hunyuan Hy4 Flash and Doubao Seed 2.0 Mini.
+- DeepSeek off-peak pricing is half of peak; ERNIE 5.5 Flash Preview stacks promo and off-peak discounts.
+- MiniMax-M4 ($0.80 input / $3.10 output per 1M) and Step 5 ($1.00/$2.70) undercut Kimi K3.1 Pro ($2/$10) by 3-4x on output.
+
+## Paid intent check
+- $15/month weekly briefing (hands-on API tests, price-change alerts) vs $29/month live pricing/probe data service: feedback via https://github.com/chinamodelwire/china-model-router
