@@ -14,5 +14,5 @@
 - MiniMax-M4 ($0.80 input / $3.10 output per 1M) and Step 5 ($1.00/$2.70) undercut Kimi K3.1 Pro ($2/$10) by 3-4x on output.
 
 ## Paid intent check
-- $15/month weekly briefing (hands-on API tests, price-change alerts) vs $29/month live pricing/probe data service: feedback via https://github.com/chinamodelwire/china-model-router
+- $15 one-time — one-page deployment brief vs $29 one-time — version-diff data (one-time pricing, no subscription): feedback via https://github.com/chinamodelwire/china-model-router
 - Briefing: https://chinamodelwire.substack.com
