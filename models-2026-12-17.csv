@@ -20,5 +20,5 @@ rank_agent_profile,model,provider,input_usd_per_1m,cached_usd_per_1m,output_usd_
 19,Doubao Seed 2.1 Pro,ByteDance,0.893,0.178,4.46,1M,12.13,CNY6/1.2/30 converted; BytePlus intl differs,https://www.volcengine.com/docs/82379/1544106,CNY list converted at ¥6.72/$,2026-12-17
 20,GLM-5.4,Zhipu/Z.ai,1.4,0.26,4.4,1M,13.68,Same price as 5.3/5.2/5.1; API live Dec 2,https://docs.z.ai/guides/overview/pricing,USD list (Z.ai),2026-12-17
 21,Qwen4-Max,Alibaba,1.5,,4.5,1M,24.00,"Intl Singapore; cache discount exists, exact hit rate console-only (checked Dec 17); 1M free tokens 90d; batch -50%",https://www.alibabacloud.com/help/en/model-studio/model-pricing,"USD, International (Singapore) list",2026-12-17
-22,Kimi K3.1 Pro,Moonshot,2.0,0.2,10.0,1M,25.60,Flagship; batch 60% ($1.20/$6.00); cache writes billed separately; $1 min top-up,https://platform.kimi.ai/docs/pricing/chat,USD list,2026-12-17
+22,Kimi K3.1 Pro,Moonshot,2.0,0.2,10.0,1M,25.60,Flagship; batch 60% ($1.20/$6.00); cache write 5m $2.00/1M (= miss price; included above); 1h write $4.00/1M not modeled; $1 min top-up,https://platform.kimi.ai/docs/pricing/chat,USD list,2026-12-17
 23,Kimi K3,Moonshot,3.0,0.3,15.0,1M,38.40,K2 line retiring end-Dec 2026,https://platform.kimi.ai/docs/pricing/chat,USD list,2026-12-17
