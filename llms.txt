@@ -12,6 +12,7 @@
 - Qwen3.8-Flash and Qwen4-Max have cache discounts whose exact hit rate Alibaba publishes only in its console; the calculator charges full input price for their cached tokens and labels this per row.
 - DeepSeek off-peak pricing is half of peak; ERNIE 5.5 Flash Preview stacks peak/off-peak tiers (its 50% promo ended Nov 30, 2026).
 - MiniMax-M4 ($0.80 input / $3.10 output per 1M) and Step 5 ($1.00/$2.70) undercut Kimi K3.1 Pro ($2/$10) by 3-4x on output.
+- Kimi K3.1 Pro cache writes: Moonshot bills cache reads, cache writes and uncached input as mutually exclusive buckets (miss $2.00, cached read $0.20, 5m write $2.00, 1h write $4.00 per 1M; default TTL 5m). The calculator's non-hit bucket already contains write tokens charged at the $2.00 input price (= 5m write price), so its $25.60 agent-profile total includes 5m writes; the 1h write tier is not modeled (worst case for that profile: $29.60).
 
 ## Paid intent check
 - $15 one-time — one-page deployment brief vs $29 one-time — version-diff data (one-time pricing, no subscription): feedback via https://github.com/chinamodelwire/china-model-router
