@@ -3,17 +3,17 @@
 > Hands-on tests of Chinese AI models for overseas developers: API price maps, cache-aware cost math, checkpoint file audits, and routing verdicts. We publish no latency numbers we have not measured.
 
 ## Free tools
-- China AI model API cost calculator: https://chinamodelwire.github.io/china-model-calculator/ — single-page tool ranking 23 Chinese models (Qwen, DeepSeek, GLM, Kimi, Doubao, MiniMax, Hunyuan, MiMo, StepFun, ERNIE) by cache-aware monthly cost. Enter monthly input/output tokens and cache-hit rate. Every row links to the vendor's own pricing page, checked Dec 17, 2026; CNY lists converted at 6.72 CNY/USD. Cheapest agent profile (10M input at 80% cache + 2M output): Qwen3.7-Flash $0.37; most expensive: Kimi K3 $38.40. Data CSV: https://chinamodelwire.github.io/china-model-calculator/models-2026-12-17.csv
+- China AI model API cost calculator: https://chinamodelwire.github.io/china-model-calculator/ — single-page tool ranking 23 Chinese models (Qwen, DeepSeek, GLM, Kimi, Doubao, MiniMax, Hunyuan, MiMo, StepFun, ERNIE) by cache-aware monthly cost. Enter monthly input/output tokens and cache-hit rate. Every row links to the vendor's own pricing page, checked Dec 21, 2026; CNY lists converted at 6.72 CNY/USD. Cheapest agent profile (10M input at 80% cache + 2M output): Qwen3.7-Flash $0.37; most expensive: Kimi K3 $38.40. Data CSV: https://chinamodelwire.github.io/china-model-calculator/models-2026-12-21.csv
 - china-model-router Skill (free, open source): https://github.com/chinamodelwire/china-model-router
 - Checkpoint Audit Pack (free, open source): https://github.com/chinamodelwire/checkpoint-audit-pack
 
-## Key facts (Dec 17, 2026 snapshot)
+## Key facts (Dec 21, 2026 snapshot)
 - Cache price, not headline input price, decides agent bills: cached input runs $0.0028-$0.006 per 1M tokens on MiMo-V2.6-Flash, Hunyuan Hy4 Flash, Doubao Seed 2.0 Mini and Qwen3.7-Flash (Alibaba implicit-cache hit = 20% of input price).
 - Qwen3.8-Flash and Qwen4-Max have cache discounts whose exact hit rate Alibaba publishes only in its console; the calculator charges full input price for their cached tokens and labels this per row.
-- DeepSeek off-peak pricing is half of peak; ERNIE 5.5 Flash Preview stacks peak/off-peak tiers (its 50% promo ended Nov 30, 2026).
+- DeepSeek off-peak pricing is half of peak; ERNIE 5.5 Flash Preview stacks peak/off-peak tiers and a vendor-listed 50% promo with no end date shown (promo not applied in the calculator ranking). Qwen3.7-Plus list carries an Alibaba-flagged limited-time 20% discount and Hunyuan Hy4 settles at 50% of list until Dec 31, 2026 23:59 Beijing; neither discount is applied in the ranking.
 - MiniMax-M4 ($0.80 input / $3.10 output per 1M) and Step 5 ($1.00/$2.70) undercut Kimi K3.1 Pro ($2/$10) by 3-4x on output.
 - Kimi K3.1 Pro cache writes: Moonshot bills cache reads, cache writes and uncached input as mutually exclusive buckets (miss $2.00, cached read $0.20, 5m write $2.00, 1h write $4.00 per 1M; default TTL 5m). The calculator's non-hit bucket already contains write tokens charged at the $2.00 input price (= 5m write price), so its $25.60 agent-profile total includes 5m writes; the 1h write tier is not modeled (worst case for that profile: $29.60).
 
 ## Paid intent check
-- $15 one-time — one-page deployment brief vs $29 one-time — version-diff data (one-time pricing, no subscription): feedback via https://github.com/chinamodelwire/china-model-router
+- $15 one-time — one-page deployment brief vs $29 one-time — version-diff data (one-time pricing, no subscription, one free update within 30 days): feedback via https://github.com/chinamodelwire/china-model-router
 - Briefing: https://chinamodelwire.substack.com
